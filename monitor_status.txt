@@ -1,4 +1,4 @@
-lastScanOK=0
+lastScanOK=1
 lastTotalEntries=5
 lastAvailable=0
-lastCheckTime=09/12/2026 00:55:48 UTC
+lastCheckTime=09/12/2026 01:05:41 UTC
